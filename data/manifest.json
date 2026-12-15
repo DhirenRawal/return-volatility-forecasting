@@ -1,0 +1,24 @@
+{
+  "provider": "Yahoo Finance via yfinance",
+  "yfinance": "1.8.0",
+  "downloaded_at_utc": "2026-12-15T09:24:13.473048+00:00",
+  "request": {
+    "start": "2004-12-01",
+    "end_exclusive": "2026-01-01",
+    "auto_adjust": false,
+    "repair": false,
+    "actions": true
+  },
+  "rows": 15915,
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "TLT"
+  ],
+  "files": {
+    "QQQ_provider.csv": "dcd830074ad45350b86674eb53687aa62925cd4397bb0a45c88966668c96be34",
+    "SPY_provider.csv": "d10ca097b64f7d3d3f8b8eb1d41b03a4438d217d81cbbbc97eb7b46a09cd7cbc",
+    "TLT_provider.csv": "9ef8efde37a3580f242f20e3cc4e8322fb9b2689d5abf28d5df8fda9cd89784a"
+  },
+  "prices_sha256": "aeb281e7705a5ffefaa11884bf560fbdb15508a292830241a0749cd080f7f17f"
+}

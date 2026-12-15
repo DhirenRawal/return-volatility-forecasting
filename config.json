@@ -1,0 +1,19 @@
+{
+  "tickers": ["SPY", "QQQ", "TLT"],
+  "primary_ticker": "SPY",
+  "download_start": "2004-12-01",
+  "sample_start": "2005-01-01",
+  "sample_end": "2025-12-31",
+  "validation_start": "2015-01-01",
+  "validation_end": "2019-12-31",
+  "test_start": "2020-01-01",
+  "refit_every": 21,
+  "rolling_sessions": 63,
+  "ewma_lambda": 0.94,
+  "hac_lags": 5,
+  "ar_orders": [1, 5],
+  "include_arma": true,
+  "minimum_train": 500,
+  "optimizer_maxiter": 500,
+  "variance_models": ["historical", "rolling_63", "ewma", "garch_normal", "garch_t"]
+}

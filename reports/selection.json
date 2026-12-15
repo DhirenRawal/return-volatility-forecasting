@@ -1,0 +1,44 @@
+{
+  "selected": {
+    "mean": "ar_5",
+    "variance": "garch_normal"
+  },
+  "validation_scores": [
+    {
+      "family": "mean",
+      "model": "ar_1",
+      "validation_loss": 0.7200101545432932,
+      "tie_priority": 0
+    },
+    {
+      "family": "mean",
+      "model": "ar_5",
+      "validation_loss": 0.7182893828900458,
+      "tie_priority": 1
+    },
+    {
+      "family": "variance",
+      "model": "garch_normal",
+      "validation_loss": 0.4090103007763875,
+      "tie_priority": 0
+    },
+    {
+      "family": "variance",
+      "model": "garch_t",
+      "validation_loss": 0.4119424181716493,
+      "tie_priority": 1
+    }
+  ],
+  "config_sha256": "0d0eb9207b0eaadb0e51fc59cd062fa8c8519af4d60d70e98103a06b94cc23ef",
+  "design_sha256": "88ccb4fbcc81746588c4180445ea23755faa3ee122a385fa5c67fbaeafad4a9f",
+  "data_sha256": "aeb281e7705a5ffefaa11884bf560fbdb15508a292830241a0749cd080f7f17f",
+  "validation_sha256": "b177931a206a1bcd3fe4d3b276f2107e0ea369d1736b5617eef55e3de972bcc8",
+  "validation_last_target": "2019-12-31",
+  "test_results_used": false,
+  "forecast_source_hashes": {
+    "data.py": "58054b5ae919d213539abf3496777a81b730899e1c752d2dce1d950c357897ad",
+    "engine.py": "e59872f42d6765f977ba7b110d7c56cc8f119865cba31f50cbe436837ec95694",
+    "models.py": "abfce0bc4b8ee89dd3c293c63c0f6d914d1456d388f2425c471ff669300262db",
+    "workflow.py": "82d2aad27098c3e2ccfa4cf864f22d83ff3cf79232f820272350be8719dae87d"
+  }
+}

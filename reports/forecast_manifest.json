@@ -1,0 +1,21 @@
+{
+  "python": "3.12.16",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "statsmodels": "0.15.0",
+    "arch": "8.0.0",
+    "exchange-calendars": "4.13.4"
+  },
+  "config_sha256": "0d0eb9207b0eaadb0e51fc59cd062fa8c8519af4d60d70e98103a06b94cc23ef",
+  "selection_sha256": "577a2312084f8baba95f9feddebaa42ad8f9af2e75058c62c50e4fcabaea2cc0",
+  "data_sha256": "aeb281e7705a5ffefaa11884bf560fbdb15508a292830241a0749cd080f7f17f",
+  "files": {
+    "validation.parquet": "b177931a206a1bcd3fe4d3b276f2107e0ea369d1736b5617eef55e3de972bcc8",
+    "test.parquet": "d788df7a5908ee009b4d29409c91138556c8522931d63dcac55dd90f38210810",
+    "validation_fits.csv": "7adc3cc27a21cc9a08180ccd2e0096cceb695f56e0721d1aadd1b06b09becbd3",
+    "test_fits.csv": "e27100cc4bdeb21d9945f43f11838d825b98794cb9e6d657583ce35526d34f31"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "forecast_manifest_sha256": "c341fd95931d1d01e5b1aa0c0662fa701102e7375828a0068977a0a460cc3b48",
+  "files": {
+    "annual_scores.csv": "fded0de8be181be208583d1618548dde73451a3b6e49884dce12248eae17caa4",
+    "comparisons.csv": "07a3afba3d993854503ca894b4013c0842508fe6b4443f3c12555751d58c5d5c",
+    "diagnostics.csv": "37752308c388c42bacd06dea1b25e0e22c03f8454e1151397775126ba98aaeac",
+    "figures/annual_variance_loss.png": "d14d61450580cc106fbc21ac2dfa80d68705441f89fe8415632f7e45b4ecd915",
+    "figures/qlike_gain.png": "0190d511a0c0a4460eb3a495e7b64619e46448a5f20c5cd535d6127fac7be120",
+    "figures/return_accuracy.png": "ec684042e378a9bfc45d8325a21d70d6091f7a1edb8cb0bd9f93e0b153c2ff66",
+    "figures/spy_tail_forecasts.png": "3c63c61759e538bfd2da9d1a58ab518ff62f27a6c58383279c879366d3674f31",
+    "figures/variance_forecasts.png": "165408c256c86234953aee6427596d16186acee80545fc8b452176eb7329f537",
+    "forecast_ledger.csv.gz": "630b0aa4b772594b65860d158a647a26181d8a70048c84d23ab8060d42597425",
+    "model_scores.csv": "b2597300a9f4bab92c3ffaf119a6562bdd551b6a5a0b811ed11d8ace82970948",
+    "results.md": "37d317718af0bcfef57527ff96e3cc1da0fa1a7a0ac043740a7b9d99e74b5deb",
+    "test_fits.csv": "e27100cc4bdeb21d9945f43f11838d825b98794cb9e6d657583ce35526d34f31",
+    "validation_fits.csv": "7adc3cc27a21cc9a08180ccd2e0096cceb695f56e0721d1aadd1b06b09becbd3",
+    "var_backtests.csv": "3d468a58f720a377d314f6986a3848a6d20cf18d6007d64d222bcebbe1510377"
+  }
+}
